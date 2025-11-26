@@ -1,0 +1,30 @@
+@charset "utf-8";
+body {
+	background-color: #8F3234;
+}
+.container header {
+	background-color: #B53636;
+}
+body {
+}
+.container header nav {
+	background-color: #B53636;
+}
+.container #hero {
+}
+
+#B53636 {
+}
+.container #hero {
+	background-image: url(../images/553505363_4143088666020491_3145659758050241574_n.jpg);
+
+}
+.container #about {
+	background-image: -webkit-linear-gradient(270deg,rgba(64,71,120,1.00) 0%,rgba(46,119,50,1.00) 100%);
+	background-image: -moz-linear-gradient(270deg,rgba(64,71,120,1.00) 0%,rgba(46,119,50,1.00) 100%);
+	background-image: -o-linear-gradient(270deg,rgba(64,71,120,1.00) 0%,rgba(46,119,50,1.00) 100%);
+	background-image: linear-gradient(180deg,rgba(64,71,120,1.00) 0%,rgba(46,119,50,1.00) 100%);
+}
+.container .banner {
+	background-image: url(../images/581988644_1377364917119553_3565333085196860877_n.jpg);
+}
